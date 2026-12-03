@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Rules 1.3.1 — 2026-12-03
+
+- Rule-only update: exclude the exact HTTPS hosts for the 20 [official Huntress SAT phishing domains](https://support.huntress.io/hc/en-us/articles/38707301079187-Allowlist-Phishing-Domains-for-Microsoft-Defender-SmartScreen) so simulated phishing pages can load. Extension version unchanged.
+
 ### d02e0d1 - Merge branch 'main' of https://github.com/CyberDrain/Check
 - Contributor: John Duprey
 - Date: 2025-08-29T14:27:08+02:00

@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "lastUpdated": "2026-11-24T00:00:00Z",
+  "version": "1.3.1",
+  "lastUpdated": "2026-12-03T06:56:58Z",
   "description": "Phishing detection logic for identifying phishing attempts targeting Microsoft 365 login pages",
   "trusted_login_patterns": [
     "^https:\\/\\/login\\.microsoftonline\\.(com|us)$",
@@ -60,7 +60,27 @@
       "^https:\\/\\/(?:[^/]*\\.)?zoom\\.us(/.*)?$",
       "^https:\\/\\/github\\.com(/.*)?$",
       "^https:\\/\\/[^/]*\\.github\\.com(/.*)?$",
-      "^https:\\/\\/[^/]*\\.github\\.io(/.*)?$"
+      "^https:\\/\\/[^/]*\\.github\\.io(/.*)?$",
+      "^https:\\/\\/securitynotifications\\.org$",
+      "^https:\\/\\/security-updater\\.com$",
+      "^https:\\/\\/amazonsecurity\\.org$",
+      "^https:\\/\\/breach-notice\\.com$",
+      "^https:\\/\\/filesharingnow\\.com$",
+      "^https:\\/\\/mailbox-quota\\.com$",
+      "^https:\\/\\/passwordsnotification\\.com$",
+      "^https:\\/\\/securelinkedin\\.com$",
+      "^https:\\/\\/fraud-assistance\\.com$",
+      "^https:\\/\\/payment-process\\.com$",
+      "^https:\\/\\/news-article\\.com$",
+      "^https:\\/\\/invite-meeting\\.com$",
+      "^https:\\/\\/feedback-collect\\.com$",
+      "^https:\\/\\/businessnotice\\.org$",
+      "^https:\\/\\/databoxonline\\.com$",
+      "^https:\\/\\/electronic-hr\\.com$",
+      "^https:\\/\\/emailtransaction\\.com$",
+      "^https:\\/\\/employee-services\\.org$",
+      "^https:\\/\\/governmentnotice\\.org$",
+      "^https:\\/\\/notificationservices\\.org$"
     ],
     "context_indicators": {
       "description": "Additional context that indicates legitimate discussion vs phishing",
